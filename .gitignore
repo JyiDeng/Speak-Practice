@@ -1,0 +1,14 @@
+node_modules/
+dist/
+/data/
+.env
+.env.*
+!.env.example
+.workbuddy/
+*.pem
+*.key
+*.p12
+.npmrc
+*.log
+.DS_Store
+release/
